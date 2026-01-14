@@ -6,4 +6,6 @@ Algunos te proporcionarán Certificado con un modico precio y otros Certificado 
 
 
 
-Que tengas un excelente día.
+Te deseamos éxito y suerte en tu carrera profesional y que tengas un excelente día.
+
+Equipo creativo de "Empleos y Cursos QA".
