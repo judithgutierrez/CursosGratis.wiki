@@ -12,7 +12,7 @@ Optimizar procesos
 
 https://www.facebook.com/share/19V9BzjSsu/
 
-<<<<< 29 enero
+<<<<< **29 enero**  >>>>>>>
 
 Transforme sus datos en agentes de negocio
 
@@ -20,7 +20,7 @@ https://www.facebook.com/share/17pM4VqnNU/
 
 ****************
 
-<<<<<<< 29 enero    >>>>>>>
+<<<<<<< **29 enero**    >>>>>>>
 
 Webinar 5 mitos de o gestión de la cibersecuridad
 
