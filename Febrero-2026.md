@@ -2,7 +2,8 @@
 
 ****************
 
-<<<<< **18 febrero   20:30 hora de mexico**  >>>>>
+# (1)
+**18 febrero   20:30 hora de mexico**
 
 Optimizar procesos
 
