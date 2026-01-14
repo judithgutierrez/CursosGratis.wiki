@@ -1,8 +1,10 @@
-Bienvenido!!!
+Bienvenid@
 
 
-El equipo creativo del grupo realizó esta mejora. 
-Ojalá te guste la  nueva presentación.
+Acá encontrarás todos los cursos gratis y pagados.
+Pensando en apoyarte en un crecimiento profesional.
 
 
-Que tengas una excelente jornada.
+
+
+Que tengas un excelente día.
