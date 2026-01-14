@@ -1,5 +1,14 @@
+****************
+
+**19 20 21 22 Enero**
+
+POWER BI - DAXUS
+
+https://www.daxus.com/acelerador-powerbi-fb?utm_source=%5BCONVERS%C3%83O%5D%20%5BLEADS%5D%20%5BLATPBI12%5D%20%5BCBO%5D%20Interesses%20BIG&utm_medium=11%20-%20%5BLATPBI12%5D%20Python&utm_campaign=latpbi12&utm_content=v07latpbi12%20-%20Agenda%20narrada%20v2&utm_term=Facebook_Mobile_Reels&fbclid=IwdGRzaAPKYsBleHRuA2FlbQEwAGFkaWQBqzEtr96Zp3NydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABHtC2B9MHc8oAUanIWfUj14COD8HULUoOoXE6Zh17DkLv81DGwrxAqESbY3-l_aem__F6Yenih9k4xAA29Xng96Q&utm_id=120241917238580583&sfnsn=wa
 
 
+****************
+ACTUALIZANDO LOS CURSOS ARRIBA QUE YA SE HABÍAN PUBLICADO Y ESTÁN VIGENTES EN EL GRUPO
 ****************
 
 
