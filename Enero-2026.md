@@ -1,5 +1,7 @@
 ***************
-**(20) DESDE HOY 14 15 16 Enero**
+
+# (20)
+**DESDE HOY 14 15 16 Enero**
 
 latam coaching networks
 
@@ -10,7 +12,8 @@ https://www.facebook.com/share/v/1FxaWqRQvi/
 NUEVAS PUBLICACIONES ARRIBA DESDE LA PUBLICACIÓN (20)
 ***************
 
-**(19) 16 Enero**
+#(19)
+**16 Enero**
 
 Lean
 
