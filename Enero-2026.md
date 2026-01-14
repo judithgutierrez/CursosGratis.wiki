@@ -22,7 +22,8 @@ https://www.instagram.com/p/DSdpXrKjB4L/?igsh=MTR1bTQyeG5pMW96cg==
 
 ****************
 
-**(18) 19 20 21 22 Enero**
+# (18)
+**19 20 21 22 Enero**
 
 POWER BI - DAXUS
 
@@ -32,9 +33,10 @@ https://www.daxus.com/acelerador-powerbi-fb?utm_source=%5BCONVERS%C3%83O%5D%20%5
 ****************
 ACTUALIZANDO LOS CURSOS ARRIBA QUE YA SE HABÍAN PUBLICADO Y ESTÁN VIGENTES EN EL GRUPO PUBLICACIONES (18) y (19)
 ****************
-***************
+*************** 
 
-**(17) 29 Enero**  
+# (17)
+**29 Enero**  
 
 Transforme sus datos en agentes de negocio
 
@@ -42,7 +44,8 @@ https://www.facebook.com/share/17pM4VqnNU/
 
 ****************
 
- **(16) 29 Enero**    
+# (16) 
+**29 Enero**    
 
 Webinar 5 mitos de o gestión de la cibersecuridad
 
@@ -51,8 +54,8 @@ https://www.facebook.com/share/1C371Naf69/
 
 ****************
 
-
-**(15) 23 Enero**  
+# (15) 
+**23 Enero**  
 
 Buk IA
 https://www.instagram.com/p/DTTlvdsAEik/?igsh=dWJhaGZybmpnZXh5
@@ -60,8 +63,8 @@ https://www.instagram.com/p/DTTlvdsAEik/?igsh=dWJhaGZybmpnZXh5
 
 ****************
 
-
-**(14) 30 Enero**  
+# (14)
+**30 Enero**  
 
 WORKSHOP GRATUITO Certificado 13 dolares
 Hay que  chatear para inscribirse
@@ -73,8 +76,8 @@ https://www.instagram.com/p/DTLWLYTDNTJ/?igsh=cnM5MDl0MHUyaXhv
 
 ****************
 
-
-**(13) 29 Enero**   
+# (13)
+**29 Enero**   
 
 CRECIMIENTO PERSONAL Y PROFESIONAL
 Liderazgo que sanan
@@ -84,8 +87,8 @@ Inscripción: https://www.instagram.com/p/DTVUtMzAOuk/?igsh=b2JjcTA0cDJnaXdu
 
 ****************
 
-
-**(12) 22 Enero** 
+# (12)
+**22 Enero** 
 
 Live gratuita de power skilss
 
@@ -94,8 +97,8 @@ https://www.instagram.com/p/DTeFQqNACus/?igsh=MXQ1NjIxZDQ1OXJmeQ==
 
 ****************
 
-
-**(11) 20 21 Enero**  
+# (11)
+**20 21 Enero**  
 
 Escalar tu empresa en 2026
 
@@ -104,8 +107,8 @@ https://www.blashdesign.com/entrenamiento-online-gratuito-horizon-26-latam-tf?ut
 
 ****************
 
-
-**(10) 21 Enero**  
+# (10)
+**21 Enero**  
 
 Como adaptarse a mercados cambiantes 
 
@@ -114,8 +117,8 @@ https://www.instagram.com/p/DTbQMVfDDew/?igsh=dzlocmt3bzVjaW4=
 
 ****************
 
-
-**(9) 29 Enero**  
+# (9)
+**29 Enero**  
 
 Ia generativa de aws y simulean
 
@@ -124,8 +127,8 @@ https://www.facebook.com/share/1DHafvTVRc/
 
 ****************
 
-
-**(8) 19  20 y 21  Enero**
+# (8)
+**19  20 y 21  Enero**
 
 Crecimiento personal... apoyo al burnout
 
@@ -134,8 +137,8 @@ https://www.facebook.com/share/1DC3eqYkYK/
 
 ****************
 
-
-**(7) 26  27, 28, 29 Enero**  
+# (7)
+**26  27, 28, 29 Enero**  
 
 Como crear tu negocio digital con tu marca personal
 
@@ -143,7 +146,8 @@ https://www.comunicatips.com/md-ada?fbclid=IwdGRjcAPT2r5leHRuA2FlbQEwAGFkaWQAAAZ
 
 ****************
 
-**(6) 19 Enero** 
+# (6)
+**19 Enero** 
 
 Pmo + ia
 
@@ -151,21 +155,24 @@ https://www.facebook.com/share/1D33pfUL84/
 
 ****************
 
-**(5) 15 Enero**  
+**15 Enero**  
 
+# (5) 
 Bootcamp  Curso de inglés o portugués de acceso gratuito
 
 https://www.icbidiomas.com/cumple-tus-metas?utm_source=facebook&utm_medium=paid&utm_campaign=%5BLEADS%5D%20C1%20-%20Cumple%20tus%20metas%2007%2F01&utm_content=AD1%20%5BFOTO%5D%20Un%20Idioma%20nuevo.%20Un%20nuevo%20t%C3%BA.&utm_term=%7B%7Bplacement%7D&hsa_acc=590141605205717&hsa_cam=120238066428690630&hsa_grp=120238066428680630&hsa_ad=120238066428670630&hsa_src=ig&hsa_net=facebook&hsa_ver=3&utm_id=120238066428690630&fbclid=PAb21jcAPT4slleHRuA2FlbQEwAGFkaWQBqyvm7dNNRnNydGMGYXBwX2lkDzU2NzA2NzM0MzM1MjQyNwABp23AGjjzRshp_iJmuIh1IiozMj_gEFNpGYLbcqPRy9FDKr4LGULHfBLrMyCZ_aem_VDOTXo7c0ExvFPKWtjmBCQ
 
 ****************
 
-**(4) 26 al 29 de Enero** 
+# (4) 
+**26 al 29 de Enero** 
 
 Maratón de excel
 
 https://maraton.smartprosoluciones.com/sp-registro-ga-a?utm_funnel=SE-LZTO-202601&utm_source=googleads&utm_campaign=23434214345&utm_medium=-&utm_term=191164899533&utm_content=791555537735&gad_source=2&gad_campaignid=23434214345&gclid=CjwKCAiA95fLBhBPEiwATXUsxN3OkiUmODUAXJpkvSpzODzUGwM-8iims4XipP2Tzot2bWWBC5e1tRoCU2sQAvD_BwE
 
-**(3) 22 Enero**  
+# (3) 
+**22 Enero**  
 
 Power skils Aprende las competencias que pide el mercado hoy.
 
@@ -173,7 +180,8 @@ https://www.facebook.com/share/17hJ7wHGTw/
 
 ****************
 
-**(2) 22 Enero**   
+# (2) 
+**22 Enero**   
 
 Como afrontar los mercados financieros
 https://www.facebook.com/share/1HcxoUjWjb/
@@ -181,7 +189,8 @@ https://www.facebook.com/share/1HcxoUjWjb/
 
 ****************
 
-**(1) 17 de Enero** 
+# (1) 
+**17 de Enero** 
 
 Webinar: asesoría de sercotec para las pymes.
 Sercotec (institución depende del min. de economía)
