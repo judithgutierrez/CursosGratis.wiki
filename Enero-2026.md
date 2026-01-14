@@ -132,7 +132,7 @@ https://www.icbidiomas.com/cumple-tus-metas?utm_source=facebook&utm_medium=paid&
 
 Maratón de excel
 
-CjwKCAiA95fLBhBPEiwATXUsxN3OkiUmODUAXJpkvSpzODzUGwM-8iims4XipP2Tzot2bWWBC5e1tRoCU2sQAvD_BwE
+https://maraton.smartprosoluciones.com/sp-registro-ga-a?utm_funnel=SE-LZTO-202601&utm_source=googleads&utm_campaign=23434214345&utm_medium=-&utm_term=191164899533&utm_content=791555537735&gad_source=2&gad_campaignid=23434214345&gclid=CjwKCAiA95fLBhBPEiwATXUsxN3OkiUmODUAXJpkvSpzODzUGwM-8iims4XipP2Tzot2bWWBC5e1tRoCU2sQAvD_BwE
 
 **22 Enero**  
 
