@@ -1,3 +1,22 @@
+
+
+
+*************
+
+# (3)
+
+Curso de como usar linkedin
+
+https://www.instagram.com/p/DTZQxRhDLKj/?igsh=cXRkN3Y3NG43Nnlx
+
+*************
+
+# (2)
+
+Como negociar
+
+https://negociartrainingcenter.com/cnegociacion/registro-cne/?utm_source=Facebook%20Ads&utm_medium=Facebook_Mobile_Feed&utm_campaign=Miedo&utm_content=Enero%202026%20%7C%20V%C3%ADdeo%20%7C%20Hook%20%231&fbclid=IwdGRjcAPWPXpleHRuA2FlbQEwAGFkaWQBqywOfIkLMnNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABHgjYnfOJSR7MV3oPtJ4pD_MQBUUEygtw79_8KnuZrjdPLrAf82xsvmEtaN3U_aem_mivpj-Q5Ubw4LP9hiRJKag&campaign_id=120238207095900482&ad_id=120238242528440482&utm_id=120238242528040482_v2_s03&utm_term=120238242528040482
+
 *************
 
 # (1)
