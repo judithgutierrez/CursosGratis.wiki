@@ -33,8 +33,11 @@ https://armonizaturiqueza.com/3pilaresriqueza-ads/?fbclid=IwdGRjcAPWflVleHRuA2Fl
 https://www.instagram.com/p/DTfsCuFAKlA/?igsh=MXM3dmxyZDVpajg5Mg==
 
 
-
 ***************
+****************
+ACTUALIZADO 16 ENERO LO DE ARRIBA
+****************
+*************** 
 
 # (20)
 **DESDE HOY 14 15 16 Enero**
