@@ -1,3 +1,39 @@
+# (24)
+
+Copilot para microsoft 365
+
+https://www.facebook.com/share/17MeatYTAh/
+
+*************
+
+# (23)
+
+Cierres contables y tributarios
+
+https://www.facebook.com/share/17ZssW7cSX/
+
+***************
+
+# (22)
+
+**24 Enero**
+
+3 pilares de la riqueza
+
+https://armonizaturiqueza.com/3pilaresriqueza-ads/?fbclid=IwdGRjcAPWflVleHRuA2FlbQEwAGFkaWQBqzCS1mjJ4nNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABHusr0nX3xORdC2BtYrhZmeSVHlAGhxjgwEU5sS_3jU37X2VbOO-GTFj3r-4__aem_ZC3WVkBtmBh97nc0hdDG1g&utm_medium=paid&utm_source=fb&utm_id=120243220170000226&utm_content=120243220170010226&utm_term=120243220169990226&utm_campaign=120243220170000226
+
+************
+
+# (21)
+
+**22 Enero**
+
+6 formas efectivas de recopilar evidencia para auditorías iso 27001
+
+https://www.instagram.com/p/DTfsCuFAKlA/?igsh=MXM3dmxyZDVpajg5Mg==
+
+
+
 ***************
 
 # (20)
