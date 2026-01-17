@@ -1,3 +1,10 @@
+***
+***
+ULTIMA ACTUALIZACIÓN 16 Enero 2026 (los últimos 4 de abajo).
+***
+***
+
+
 # (24)
 
 Copilot para microsoft 365
