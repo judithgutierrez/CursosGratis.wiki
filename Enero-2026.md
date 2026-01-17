@@ -1,6 +1,6 @@
 ***
 ***
-ULTIMA ACTUALIZACIÓN 16 Enero 2026 (los últimos 4 de abajo).
+ULTIMA ACTUALIZACIÓN 16 ENERO 2026 (LOS ÚLTIMOS 4 DE ABAJO).
 ***
 ***
 
