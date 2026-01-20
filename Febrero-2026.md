@@ -1,8 +1,71 @@
 
 
+***********
+
+# (7)
+
+**26 Febrero**
+
+Los 3 frenos que quebrarán tu negocio.
+
+https://www.pasosalexito.com/webinars/los-3-frenos-que-quebraran-tu-negocio/?utm_source=META&utm_medium=Cold%20Audiences%20LATAM%20-%20Demographics%20%26%20Interest&utm_campaign=Enero%202026%20-%20Leads%20-%20Webinar%20Los%203%20frenos%20que%20quebrar%C3%A1n%20tu%20negocio&utm_content=Ad%204%20-%20Copy&fbc_id=120245500656930348&h_ad_id=120245501514360348&fbclid=IwdGRzaAPYWepleHRuA2FlbQEwAGFkaWQBqzKlj9CFrHNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABHuGOnB9SZquisNdtknKWzx1QtBTs0EiVPoCnOh95ZykcasPAHqpR9M7EetTk_aem_Elll_MK-Y-bk1HE7E7zkeg&utm_id=120245500655750348_v2_s01&utm_term=120245500656930348
+
+
+******
+
+# (6)
+
+**17 febrero**
+
+Intervención organizacional en Climas laborales de crisis
+
+https://www.facebook.com/share/1LSJzie7EZ/
+
+********
+
+# (5)
+
+**4 Febrero**
+
+Hashtag
+
+https://lp.hashtagcapacitaciones.com/excel/masterclass/inscripcion?fonte=igfb-chile&origemurl=120239412945240593&origemads=120239451114900593&utm_source=facebook-ads&utm_medium=00__Viu_LP_e_video_convite&utm_campaign=L_EXCAP_LEXCAP07_02_LEADS_CH_Excel_Masterclass_45_mais&utm_content=ADV_LEXCAP07_02h_sem_data_Melqui&conversion=lcto-lexcap07-fev26-chile&fbclid=IwZXh0bgNhZW0BMABhZGlkAastJNdBaAFzcnRjBmFwcF9pZAwzNTA2ODU1MzE3MjgAAR5Zg6x6pL3bqPes9Oc4TiLSRtl1rhz6wrICz7qM6q10g7u99NG5XL-U8SlFBQ_aem_R85xjutyiWxETBeGzGSTnw&utm_id=120239412944960593&utm_term=120239412945240593&curso=excel
+
+********
+
+# (4)
+
+3 febrero
+
+Curso gratuito  de ofimatica
+
+https://www.facebook.com/share/187KiHGWdN/
+
+*********
+
+# (3)
+
+**2 Febrero**
+
+Bim
+
+https://www.facebook.com/share/1N7KSLAXdj/
+
+************
+
+# (2)
+
+**16 Febrero**
+
+Modelo zero trust
+
+https://www.facebook.com/share/p/1HHf3QiEgQ/
+
+
 ****************
 
 # (1)
+
 **18 febrero   20:30 hora de mexico**
 
 Optimizar procesos
@@ -11,4 +74,5 @@ https://www.facebook.com/share/19V9BzjSsu/
 
 
 ****************
+
 
