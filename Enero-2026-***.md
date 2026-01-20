@@ -4,6 +4,8 @@ ULTIMA ACTUALIZACIÓN 20 ENERO 2026 (LOS ÚLTIMOS 10 DE ABAJO).
 ***
 ***
 
+# (34)
+
 **29 Enero**
 
 Sincronizacion del ciclo de demanda. Enfoque en rentabilidad y valor
@@ -11,6 +13,8 @@ Sincronizacion del ciclo de demanda. Enfoque en rentabilidad y valor
 https://www.facebook.com/share/1FcpoSHeqn/
 
 *****
+
+# (33)
 
 **22 Enero**
 
@@ -22,6 +26,8 @@ https://www.facebook.com/share/1BhvtcHJsJ/
 
 *****
 
+# (32)
+
 **20 21 Enero**
 
 Sistema para que tu empresa funcione sola
@@ -30,16 +36,18 @@ https://www.blashdesign.com/entrenamiento-online-gratuito-horizon-26-latam-tf?ut
 
 *****
 
+# (31)
+
 **21 Enero**
 
 Visualización de datos para comunicar insight
 
 https://www.facebook.com/share/1AdJH2Aqdy/
 
-************
-
 
 ********
+
+# (30)
 
 **24 Enero**
 
@@ -49,6 +57,9 @@ Mito del balance vida- trabajo
 https://www.instagram.com/p/DTkhUnzADpL/?igsh=dmU3MnB0ZGhib29t
 
 ******
+
+# (29)
+
 **27 Enero**
 
 Psicoterapia emocional sistémica
@@ -56,6 +67,8 @@ Psicoterapia emocional sistémica
 https://www.facebook.com/share/1D8sd6WhH2/
 
 ********
+
+# (28)
 
 **27 Enero**
 
