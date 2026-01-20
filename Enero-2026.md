@@ -1,5 +1,105 @@
 ***
 ***
+ULTIMA ACTUALIZACIÓN 20 ENERO 2026 (LOS ÚLTIMOS 10 DE ABAJO).
+***
+***
+
+**29 Enero**
+
+Sincronizacion del ciclo de demanda. Enfoque en rentabilidad y valor
+
+https://www.facebook.com/share/1FcpoSHeqn/
+
+*****
+
+**22 Enero**
+
+Kinedrik
+
+Datos en tuempo real
+
+https://www.facebook.com/share/1BhvtcHJsJ/
+
+*****
+
+**20 21 Enero**
+
+Sistema para que tu empresa funcione sola
+
+https://www.blashdesign.com/entrenamiento-online-gratuito-horizon-26-latam-tf?utm_source=meta&utm_medium=cpc_latam&utm_campaign=6917863431465&utm_content=6917863433265&utm_term=6917863434465&fbclid=IwdGRjcAPZnPtleHRuA2FlbQEwAGFkaWQAAAZLjfKT0XNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABHnn_Theb4DCGH4x6GfbiJMtOaa7gqsubAy1QRnS8eTQ0VwjBtnVdXjI23txM_aem_Jr8I_S9CUQzmdgXlLxuMBQ&utm_id=6917863431465
+
+*****
+
+**21 Enero**
+
+Visualización de datos para comunicar insight
+
+https://www.facebook.com/share/1AdJH2Aqdy/
+
+************
+
+
+********
+
+**24 Enero**
+
+Mito del balance vida- trabajo
+3 claves para eliminar la insatisfación del 2025
+
+https://www.instagram.com/p/DTkhUnzADpL/?igsh=dmU3MnB0ZGhib29t
+
+******
+**27 Enero**
+
+Psicoterapia emocional sistémica
+
+https://www.facebook.com/share/1D8sd6WhH2/
+
+********
+
+**27 Enero**
+
+Facility services
+
+https://datascope.io/es/webinar-facility/?utm_campaign=Facility%20Service&utm_source=facebook&utm_medium=paid&hsa_acc=483413283547101&hsa_cam=120228465384320466&hsa_grp=120233554477540466&hsa_ad=120233752355130466&hsa_src=fb&hsa_net=facebook&hsa_ver=3&fbclid=IwdGRjcAPYYodleHRuA2FlbQEwAGFkaWQBqyz0nVvvcnNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABHlvGucZ2KhUPgfy4Eojb6o6N0-B_wqKwR_Snvb1Hq8tt92oGOq6lv5iJgssE_aem_87gs0aRxRJyQSxhF58OtZg&utm_id=120239239471200466&utm_content=120239239471230466&utm_term=120239239471240466
+
+******
+
+# (27)
+
+**27, 28, 29 Enero**
+
+Latam couching networks - pnl
+
+https://www.instagram.com/p/DTlsazXgGG7/?igsh=Z2h5ZDBkbjJlZTRk
+
+***************
+
+# (26)
+
+Latam couching networks, link de 50% de descuento
+
+Latam Coaching Network | Escuela de coaching #1 en Latinoamérica https://share.google/8sCyrxjnqXsWFrS8I
+
+***************
+
+# (25)
+
+**22 Enero**
+
+Crecer en autoconocimiento con la IA
+
+https://www.instagram.com/p/DTldhYqgKz_/?igsh=cWdzMTk2Y3B0eHpi
+
+*************
+
+
+
+
+
+
+***
+***
 ULTIMA ACTUALIZACIÓN 16 ENERO 2026 (LOS ÚLTIMOS 4 DE ABAJO).
 ***
 ***
