@@ -1,5 +1,33 @@
 ***
 ***
+ULTIMA ACTUALIZACIÓN 28 ENERO 2026 (LOS ÚLTIMOS 2 DE ABAJO).
+***
+***
+
+
+
+# (36)
+
+**29 Enero**
+
+Asume tu poder sagrado
+
+https://www.facebook.com/share/r/17oYS9zkkq/
+
+*****
+
+# (35)
+
+**31 Enero**
+
+Porqué dejamos de disfrutar el proceso cuando emprendemos
+
+https://www.instagram.com/p/DT-jQFmjFqs/?igsh=MWFwanN3NXEzNTlxNg==
+
+
+
+***
+***
 ULTIMA ACTUALIZACIÓN 20 ENERO 2026 (LOS ÚLTIMOS 10 DE ABAJO).
 ***
 ***
