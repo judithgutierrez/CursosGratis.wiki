@@ -1,3 +1,20 @@
+
+
+***
+***
+ULTIMA ACTUALIZACIÓN 29 ENERO 2026 (EL ÚLTIMO 1 DE ABAJO).
+***
+***
+
+# (37)
+
+**30 Enero**
+
+Power BI (sin certificado)
+
+El enlace de la clase:  https://meet.google.com/agj-wtaa-xfc
+hora del curso según país: https://www.timeanddate.com/worldclock/fixedtime.html?msg=Clase+Power+BI&iso=20260129T19&p1=41
+
 ***
 ***
 ULTIMA ACTUALIZACIÓN 28 ENERO 2026 (LOS ÚLTIMOS 2 DE ABAJO).
