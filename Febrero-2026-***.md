@@ -4,9 +4,20 @@
 ULTIMA ACTUALIZACIÓN 30 ENERO 2026 LOS ÚLTIMOS 2 DE ABAJO
 ***
 ***********
+
+# (12)
+
+**2 Febrero**
+
+Clase de aws gratis
+
+https://www.facebook.com/share/v/1EG3D7kYF3/
+
+***
+
 # (11)
 
-*10 y 11 febrero*
+**10 y 11 febrero**
 
 Lean y kaizen 
 
