@@ -1,3 +1,17 @@
+
+***
+***
+ULTIMA ACTUALIZACIÓN 30 ENERO 2026 LOS ÚLTIMOS 2 DE ABAJO
+***
+***********
+# (11)
+
+*10 y 11 febrero*
+
+Lean y kaizen 
+
+https://www.facebook.com/share/1C4zq3AKud/
+
 ***
 ***
 ULTIMA ACTUALIZACIÓN 28 ENERO 2026 LOS ÚLTIMOS 3 DE ABAJO
