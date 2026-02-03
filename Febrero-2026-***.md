@@ -6,6 +6,19 @@ ULTIMA ACTULIZACION 3 FEBRERO 2026 1 DE ABAJO
 ***
 
 ***
+# (27)
+
+*18 Febrero*
+
+21 horas
+
+six sigma
+
+
+https://certificacion.continuumconsultoria.com/white-belt-2026?fbclid=IwdGRjcAPqXn1leHRuA2FlbQEwAGFkaWQBqyycufBlunNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABHpfmZYy3oscI66TA211z4NJ3r5gklxjAj8QUIkRqz6GJ3SBHANC1zdAosAI7_aem_XXrD1P5XIuVPY6Y_6hkRTg&utm_medium=paid&utm_source=fb&utm_id=120238445559500074&utm_content=120238445559560074&utm_term=120238445559590074&utm_campaign=120238445559500074
+
+
+***
 # (26) 
 
 *5 Febrero*
