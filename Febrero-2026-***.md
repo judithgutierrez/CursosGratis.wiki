@@ -4,7 +4,22 @@
 ULTIMA ACTULIZACION 3 FEBRERO 2026 1 DE ABAJO
 ***
 ***
+
+
 ***
+# (21) 
+*10, 11 y 12 Febrero*
+
+19:00 hrs España
+
+Curso gratuito de finanzas personales
+
+Inscripción: https://thebigschool.com/sp/curso-finanzas-personales-a-fads/?utm_source=meta&utm_medium=cpc&utm_campaign=mfin1-lz-curso-finanzas&hsa_acc=242955207067459&hsa_cam=120241879320850111&hsa_grp=120241879320880111&hsa_ad=120241879321040111&hsa_src=ig&hsa_net=facebook&hsa_ver=3&utm_id=120241879320880111_v2_s04_e380_i20260131&utm_content=120241879321040111&utm_term=120241879320880111&fbclid=PAb21jcAPrQ41leHRuA2FlbQEwAGFkaWQBqy9ckfbXT3NydGMGYXBwX2lkDzU2NzA2NzM0MzM1MjQyNwABp7U1DnSzkzQhPBUrYYg6nf7NpCMdAp9AH_y9mz7srvB7ufiuif7KSQ7ulgxb_aem_KK3fNTHLQGLbUfSkKJYv2g&campaign_id=120241879320850111&ad_id=120241879321040111
+
+https://www.instagram.com/p/DT-NGGPDItZ/?igsh=OGNkdzYxZTJqNXox
+
+***
+
 # (20)  
 
 10, 11, 12 y 15 Febrero
