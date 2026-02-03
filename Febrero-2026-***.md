@@ -4,6 +4,18 @@
 ULTIMA ACTULIZACION 3 FEBRERO 2026 1 DE ABAJO
 ***
 ***
+# (17)
+
+
+*18 Febrero*
+
+Webinar Phisical AI: el poder de la automatización inteligente
+
+https://www.instagram.com/p/DT2vAu3ADz7/?igsh=ZDcxZXBqMGQ5MXRm
+
+
+
+***
 
 # (16)
 *18 Febrero*
