@@ -5,6 +5,17 @@ ULTIMA ACTULIZACION 3 FEBRERO 2026 1 DE ABAJO
 ***
 ***
 ***
+# (20)  
+
+10, 11, 12 y 15 Febrero
+
+semana power bi, imparable
+
+https://www.facebook.com/share/1Abm5qurET/ 
+
+INSCRICIÓN: https://www.semanaimparable.com/power-bi?utm_source=facebookads&utm_medium=facebookads&utm_campaign=latamatencion&utm_content=latamatencion&fbclid=IwdGRjcAPsTdtleHRuA2FlbQEwAGFkaWQBqy2gCQyjwnNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABHijcJhjt_Qxs0ew1_ziRZuwZuPgylrzpbBF-Q4K4f3VLdpfLqiP_dh3t1GyD_aem_IG_kDOnBmzrgQGFLospMtw&utm_id=120206382662780690&utm_term=120239978953000690
+
+***
 
 # (19)
 *4 Febrero*
