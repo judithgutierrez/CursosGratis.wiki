@@ -5,6 +5,19 @@ ULTIMA ACTULIZACION 3 FEBRERO 2026 1 DE ABAJO
 ***
 ***
 
+# (28)  
+
+*4 Febrero*
+
+20:00 hora Chile
+
+Alaimolabs: como crear roadmaps en la era de la IA
+
+https://www.instagram.com/p/DUGzhjjjBHG/?igsh=MXdpNjBwM3JuaDVtYQ== 
+
+Inscripción: https://alaimolabs.com/es/courses/pl103?utm_source=ig&utm_medium=Instagram_Reels&utm_campaign=PL103260204&utm_id=120240188629300149_v2_s03&utm_content=120240188629220149&utm_term=120240188629300149&fbclid=PAb21jcAPqML5leHRuA2FlbQEwAGFkaWQBqy3bh8LThXNydGMGYXBwX2lkDzU2NzA2NzM0MzM1MjQyNwABp6wUfzzCaBT9HLjWWrNb6RBuHjl8-u5jpvDSmBJmJrOsQgsTworjFA4vheLb_aem_UARD7ZktseULvizES7bacA
+
+
 ***
 # (27)
 
