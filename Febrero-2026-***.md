@@ -5,9 +5,33 @@ ULTIMA ACTULIZACION 3 FEBRERO 2026 1 DE ABAJO
 ***
 ***
 
+***
+# (24) 
+**5 Febrero**
+
+19:30 hrs  uruguay
+
+concientemente: 3 claves para cortar patrones automáticos
+
+Inscripción: https://katherynchagas.com/masterclass?fbclid=IwdGRjcAPrF1JleHRuA2FlbQEwAGFkaWQBqz872SrJ-3NydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABHv9P4pTJVsAZqVlsExZ6K6TTveQgpGpDWnCTHYFaL86BveP5Jww4iTSN92ZM_aem_Fmff_0FN7dsIJ1-CjDOyDw&utm_medium=paid&utm_source=fb&utm_id=120258971684730555&utm_content=120259339344730555&utm_term=120258971684740555&utm_campaign=120258971684730555
+
+***
+# (23) 
+**15 de febrero**
+
+13:00 pm peru
+
+Como hackear el inglés
+
+https://www.facebook.com/share/1B6ke5czqB/
+
+Inscripción: https://hackeaelinglesen6dias.com/home?fbclid=IwdGRjcAPrGFlleHRuA2FlbQEwAGFkaWQBqy-J8vPScHNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABHtTLyQfPQe1shdbnFZZ1T-1xpYSm-DLvvCUzJXXkv_Bz6Urm0-VX-BmBKg73_aem_Y9gyqcJNNLX2wAFCvyAgjw&utm_medium=paid&utm_source=fb&utm_id=120242083055150528&utm_content=120242084318150528&utm_term=120242083055490528&utm_campaign=120242083055150528
+
+***
+
 # (22) 
 
-*4 Febrero*
+**4 Febrero**
 
 15:00 hrs argentina
 
@@ -18,7 +42,7 @@ Inscribirse: https://semillalibero.com/experiencia/?utm_medium=paid&utm_source=i
 
 ***
 # (21) 
-*10, 11 y 12 Febrero*
+**10, 11 y 12 Febrero**
 
 19:00 hrs España
 
@@ -32,7 +56,7 @@ https://www.instagram.com/p/DT-NGGPDItZ/?igsh=OGNkdzYxZTJqNXox
 
 # (20)  
 
-10, 11, 12 y 15 Febrero
+**10, 11, 12 y 15 Febrero**
 
 semana power bi, imparable
 
@@ -43,7 +67,7 @@ INSCRICIÓN: https://www.semanaimparable.com/power-bi?utm_source=facebookads&utm
 ***
 
 # (19)
-*4 Febrero*
+**4 Febrero**
 
 20:00 perú
 
@@ -59,7 +83,7 @@ https://www.instagram.com/p/DTTTfwzgCn9/?igsh=cnVjcHhkcjFwd3Rs
 
 
 
-*4 Febrero*
+**4 Febrero**
 
 19:30
 
@@ -71,7 +95,7 @@ https://www.instagram.com/p/DUMEctcjDr8/?igsh=MTM1OGdmNms5cGV4eg==
 ***
 
 # (17)
-*18 Febrero*
+**18 Febrero**
 
 Webinar Phisical AI: el poder de la automatización inteligente
 
@@ -82,7 +106,7 @@ https://www.instagram.com/p/DT2vAu3ADz7/?igsh=ZDcxZXBqMGQ5MXRm
 ***
 
 # (16)
-*18 Febrero*
+**18 Febrero**
 
 11:00
 
@@ -95,7 +119,7 @@ https://register.gotowebinar.com/register/5306099531720598871?source=landing-pag
 ***
 
 # (15)
-*23 al 28 Febrero*
+**23 al 28 Febrero**
 
 Semana del trabajo virtual
 
@@ -106,7 +130,7 @@ https://vip.academiatrabajovirtual.com/registro-glpmax?utm_source=YT&utm_medium=
 
 # (14)
 
-*4 Febrero*
+**4 Febrero**
 
 18:00 mexico
 
@@ -120,7 +144,7 @@ https://www.facebook.com/share/r/14Yj2tKQHHQ/
 
 # (13)
 
-*7 Febrero*
+**7 Febrero**
 19:30 HORA PERU
 
 Masterclass Gratuita
