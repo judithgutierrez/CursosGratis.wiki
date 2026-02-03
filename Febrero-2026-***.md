@@ -6,6 +6,23 @@ ULTIMA ACTULIZACION 3 FEBRERO 2026 1 DE ABAJO
 ***
 
 ***
+# (26) 
+
+*5 Febrero*
+
+Crea y optimiza prompt en tus modelos de maching learning
+https://www.facebook.com/share/189UrTkk61/
+
+***
+
+# (25) 
+
+*12 Febrero*
+
+Neurociencias para el liderazgo
+https://www.facebook.com/share/p/1Awc3THJb6/
+
+***
 # (24) 
 **5 Febrero**
 
