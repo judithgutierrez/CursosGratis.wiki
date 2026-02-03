@@ -5,6 +5,16 @@ ULTIMA ACTULIZACION 3 FEBRERO 2026 1 DE ABAJO
 ***
 ***
 
+# (22) 
+
+*4 Febrero*
+
+15:00 hrs argentina
+
+encontrá la idea de tu libro para crecer con tu marca personal
+
+Inscribirse: https://semillalibero.com/experiencia/?utm_medium=paid&utm_source=ig&utm_id=120240670151180676&utm_content=120240670825850676&utm_term=120240670151140676&utm_campaign=120240670151180676&fbclid=PAb21jcAPrQEdleHRuA2FlbQEwAGFkaWQBqy5Az4sxpHNydGMGYXBwX2lkDzU2NzA2NzM0MzM1MjQyNwABp7UGMSnfm9WkL444pNU7PlWX-FrRCP_dbRPf8oxPGxwb5zVFI-KHyhjajkJ4_aem_RmnlzTII7Em3SxLzPhWgqQ
+
 
 ***
 # (21) 
