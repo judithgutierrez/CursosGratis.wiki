@@ -4,7 +4,20 @@
 ULTIMA ACTULIZACION 3 FEBRERO 2026 1 DE ABAJO
 ***
 ***
+***
 
+# (19)
+*4 Febrero*
+
+20:00 perú
+
+De la idea a la historia
+
+https://www.instagram.com/p/DTTTfwzgCn9/?igsh=cnVjcHhkcjFwd3Rs
+
+
+
+***
 
 # (18)
 
