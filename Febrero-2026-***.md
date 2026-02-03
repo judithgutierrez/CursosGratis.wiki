@@ -4,9 +4,24 @@
 ULTIMA ACTULIZACION 3 FEBRERO 2026 1 DE ABAJO
 ***
 ***
+
+
+# (18)
+
+
+
+*4 Febrero*
+
+19:30
+
+Domina Mulesoft (para ser un Mulesoft developer)
+
+https://www.instagram.com/p/DUMEctcjDr8/?igsh=MTM1OGdmNms5cGV4eg==
+
+
+***
+
 # (17)
-
-
 *18 Febrero*
 
 Webinar Phisical AI: el poder de la automatización inteligente
