@@ -1,6 +1,62 @@
 
 ***
 ***
+ULTIMA ACTULIZACION 3 FEBRERO 2026 1 DE ABAJO
+***
+***
+
+# (16)
+*18 Febrero*
+
+webinar ciberseguridad no negociable en  contabilidad y remuneraciones
+
+https://register.gotowebinar.com/register/5306099531720598871?source=landing-page&fbclid=IwVERTSAPtbHRleHRuA2FlbQIxMABzcnRjBmFwcF9pZAwzNTA2ODU1MzE3MjgAAR4UDghqW2oIPc7KFk7DstwZBkzfhIbgA0BumM_l2orQA0dMpaIxtMdNHUlEag_aem_8MWbO5UcxN_ikwAN98eiCQ&sfnsn=wa   
+
+
+
+***
+
+# (15)
+*23 al 28 Febrero*
+
+Semana del trabajo virtual
+
+https://vip.academiatrabajovirtual.com/registro-glpmax?utm_source=YT&utm_medium=CPC&utm_campaign=Frio&utm_content=Cap_PMax_Nuevos&utm_term=ALL_PMAX&gad_source=2&gad_campaignid=23460588223&gclid=CjwKCAiAs4HMBhBJEiwACrfNZc0PTSywMSy-klQM2DRFpG5aisPz2P3skI65mXopNYNql-qgfjNCixoCdTkQAvD_BwE
+
+
+***
+
+# (14)
+
+*4 Febrero*
+
+18:00 mexico
+
+Aprender aleman
+
+https://www.facebook.com/share/r/14Yj2tKQHHQ/
+
+
+
+***
+
+# (13)
+
+*7 Febrero*
+19:30 HORA PERU
+
+Masterclass Gratuita
+LOS PROBLEMAS
+Principales que enfrentan los CyberSOC en LATAM
+
+https://academiadeciberseguridad.com/webinar-de-ciberseguridad/?utm_source=meta&utm_medium=ads&utm_campaign=masterclass_cybersoc_latam&utm_content=problemas_soc&utm_id=120240412746920411&utm_term=120240604648170411&fbclid=PAb21jcAPt8c1leHRuA2FlbQEwAGFkaWQBqy4xYW0ty3NydGMGYXBwX2lkDzU2NzA2NzM0MzM1MjQyNwABp4DBsvQwg6C041SGnqMKpvLSXVqHgas_I7P-c4v74h-gOU8UNBt6bmGXG1OQ_aem_lx6dCcfalvlc0CKmtzXTpA
+
+
+
+
+
+***
+***
 ULTIMA ACTUALIZACIÓN 30 ENERO 2026 LOS ÚLTIMOS 2 DE ABAJO
 ***
 ***********
