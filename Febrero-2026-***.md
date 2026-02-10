@@ -31,7 +31,7 @@ https://www.facebook.com/share/v/1F9dh8EBMC/
 **23 al 26 febrero
 19:00 madrid
 
-Hero
+Learning Heroes : curso de IA
 https://www.instagram.com/p/DUk_1lvDBIt/?igsh=bGtjMnMweXdrNXd6
 
 Inscripción: https://programas.learningheroes.com/ia-heroes/ia-heroes-live?bp=07&utm_campaign=iah14_lallamativa_meta_leads_chile_lanzamiento&utm_source=facebook&utm_medium=paid&hsa_acc=1661757867611663&hsa_cam=120241813128190153&hsa_grp=120242046650120153&hsa_ad=120242046650420153&hsa_src=%5BSITE_SOURCE_NAME%5D&hsa_net=facebook&hsa_ver=3&fbclid=PAT01DUAP4N9dleHRuA2FlbQIxMABzcnRjBmFwcF9pZA81NjcwNjczNDMzNTI0MjcAAaeMZL_62--w9OEK-j5OkWXKg-WBOtS8IMzAr-CTv_Nj7f4-m8dVNyK071YC4Q_aem_q1tlN8TRIVqruAKrXNwyPQ
