@@ -1,8 +1,18 @@
 ***
 ***
-ULTIMA ACTULIZACION 10 FEBRERO 2026, LOS 3 DE ABAJO
+ULTIMA ACTULIZACION 10 FEBRERO 2026, LOS 4 DE ABAJO
 ***
 ***
+
+
+# (32)   
+
+**14 de marzo en Chile**
+
+"Insight coaching summit"  
+Encuentro de alumnos de latam coaching network (de que se trata: Libros de alumnos, se suman 3 empresas de Coaching, Neurociencias y modelos avanzados en el Coaching y el impacto de la IA)
+
+https://www.facebook.com/share/v/1F9dh8EBMC/ 
 
 ***
 
