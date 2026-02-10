@@ -1,10 +1,20 @@
 ***
 ***
-ULTIMA ACTULIZACION 10 FEBRERO 2026, LOS 4 DE ABAJO
+ULTIMA ACTULIZACION 10 FEBRERO 2026, LOS 5 DE ABAJO
 ***
 ***
 
+# (33) 
+ 
+**17 febrero**
 
+14:00
+
+Aprende a desarrollar con IA usando Spec-Driven Development (SDD) para generar código fiable, escalable y listo para producción.
+
+https://www.instagram.com/p/DUbxOxxAEjT/?igsh=cnN3MXltNTduOHhm
+
+***
 # (32)   
 
 **14 de marzo en Chile**
