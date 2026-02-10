@@ -1,3 +1,44 @@
+***
+***
+ULTIMA ACTULIZACION 10 FEBRERO 2026, LOS 3 DE ABAJO
+***
+***
+
+***
+
+# (31) 
+
+**23 al 26 febrero
+19:00 madrid
+
+Hero
+https://www.instagram.com/p/DUk_1lvDBIt/?igsh=bGtjMnMweXdrNXd6
+
+Inscripción: https://programas.learningheroes.com/ia-heroes/ia-heroes-live?bp=07&utm_campaign=iah14_lallamativa_meta_leads_chile_lanzamiento&utm_source=facebook&utm_medium=paid&hsa_acc=1661757867611663&hsa_cam=120241813128190153&hsa_grp=120242046650120153&hsa_ad=120242046650420153&hsa_src=%5BSITE_SOURCE_NAME%5D&hsa_net=facebook&hsa_ver=3&fbclid=PAT01DUAP4N9dleHRuA2FlbQIxMABzcnRjBmFwcF9pZA81NjcwNjczNDMzNTI0MjcAAaeMZL_62--w9OEK-j5OkWXKg-WBOtS8IMzAr-CTv_Nj7f4-m8dVNyK071YC4Q_aem_q1tlN8TRIVqruAKrXNwyPQ
+
+***
+
+# (30) 
+
+**22 al 25 Febrero**
+
+Curso de power bi:
+https://www.facebook.com/share/r/1AAeyRDPaX/
+
+Inscripción: https://datlyeducacion.com/cursogratispowerbip?utm_campaign=POWERBI-LANZAMIENTO4CLASES-FEBRERO2026&utm_source=facebook-ads&utm_medium=POWERBI-LANZAMIENTO4CLASES%20AD4&utm_content=Ad4&ltk_fcm=120243716422260079&ltk_fag=120243716768980079&ltk_fac=120243716768990079&ltk_fne=fb&fbclid=IwdGRjcAP4NQpleHRuA2FlbQEwAGFkaWQBqzEF_PdA_3NydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABHlhM5AA7c9ouMWtLXfh4ZwPEUWBdVR8UgucVc2YIW0kSU6LbqxPjmFKoWErc_aem_a4XWuMP5xZTD96_5S0jQOQ&utm_id=120243716422260079&utm_term=120243716768980079
+
+***
+
+# (29) 
+
+**17 febrero**
+
+19:30 chile
+
+Liderazgo efectivo y Relaciones
+https://www.instagram.com/p/DUj4LTrDMZ7/?igsh=emh0enlhb2xoYWty
+
+
 
 ***
 ***
@@ -7,7 +48,7 @@ ULTIMA ACTULIZACION 3 FEBRERO 2026, LOS 16 DE ABAJO
 
 # (28)  
 
-*4 Febrero*
+**4 Febrero**
 
 20:00 hora Chile
 
