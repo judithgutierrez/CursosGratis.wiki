@@ -6,7 +6,7 @@
 
 17:00 pm hora madrid
 
-Webinar imoumso creativo
+Webinar impulso creativo
 
 https://www.instagram.com/p/DU-csHPjKTL/?igsh=YzZydm45bWh6ZThv
 
