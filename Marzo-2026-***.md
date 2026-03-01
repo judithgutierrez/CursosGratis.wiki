@@ -79,6 +79,8 @@ https://www.instagram.com/p/DUtMzdZgG02/?igsh=NXJxendkMnVwY3Bz
 # 7
 
 Plc + python + nodered
+
+10, 11 y 12 marzo
 20:00 hrs argentina
 
 https://www.instagram.com/p/DVHjU63gFH4/?igsh=OG1oZ2V1Y2dtMHZ0
