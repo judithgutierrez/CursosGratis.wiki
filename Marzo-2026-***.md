@@ -1,17 +1,115 @@
+
+***
+***
+ultima actualizacion 20 marzo 2026 (los 10 de abajo)
+***
+***
+
+***
+# 37
+Onboarding y recluyamiento con IA
+21 marzo
+10Am hora peru
+
+https://www.instagram.com/p/DWE0lFegjIx/?igsh=bWZwaTQ1dHdlZWk2
+
+***
+# 36
+MDR para entornos microsoft
+25 marzo
+Presencial
+20:00 chile
+
+https://www.instagram.com/p/DV8vw0ajPDN/?igsh=YjFkY3plbXIxY2F3
+
+***
+# 35
+De estrategia a arquitectura
+20 marzo
+
+19:00 pm hora peru
+
+https://www.facebook.com/share/1GKL7pARng/
+
+***
+# 34
+
+Cripto heroes
+23 al 26 marzo
+
+https://www.instagram.com/p/DV0_3ziDPza/?igsh=djkxNWExdXJsa3kw
+
+******
+# 33
+
+Todo lo que debes saber para que no fallen tus indicadores
+26 Marzo
+21:00 chile
+
+https://www.instagram.com/p/DVx7P5sjIeq/?igsh=MXQyOHE2M2o4Y28yeQ==
+
+
+***
+# 32
+
+Datly:
+Curso gratuito de power bi
+
+22 al 25 marzo
+
+https://www.facebook.com/share/r/1E7KBsak2G/
+
+Inscripcion
+https://datlyeducacion.com/cursogratispowerbip?utm_campaign=POWERBI-LANZAMIENTO4CLASES-MARZO2026&utm_source=facebook-ads&utm_medium=POWERBI-LANZAMIENTO4CLASES%20AD1&utm_content=Ad12&ltk_fcm=120244943752860079&ltk_fag=120244943752760079&ltk_fac=120244944349380079&ltk_fne=fb&fbclid=IwdGRjcAQipkpleHRuA2FlbQEwAGFkaWQBqzIjziyyn3NydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABHlrHuu2LAYWi3GRvAjOZMisW8XbIUYs79qa8aiALlGH9d9O_pwxagErDQtvn_aem_CKU78gZBuhc75OIx1d96Aw&utm_id=120244943752860079&utm_term=120244943752760079
+
+***
+# 31
+
+Banco central: sistema de finanzas abiertas
+
+31 marzo
+
+https://www.instagram.com/p/DVrPbdZgPyK/?igsh=MzlsMnQ0dW80c2dt
+
+***
+# 30
+
+Netec
+Microsoft: Seguridad, cumplimiento, identidad
+
+24 marzo
+16 a 18 hrs
+Gmt-6 cdmx
+
+https://www.facebook.com/share/18BG19F9MQ/
+
+
+***
+# 29
+Learning Heroes : criptomomedas
+23 al 26 marzo
+19 horas madrid
+
+Inscripcion:
+https://programas.learningheroes.com/crypto-heroes/live?utm_term=&utm_campaign=WA_CH14_GANADORES-PREVIOS_YOUTUBE_ESPA%C3%91A_PROSPECTING&utm_source=adwords&utm_medium=ppc&hsa_acc=7597307839&hsa_cam=23638357601&hsa_grp=200856778544&hsa_ad=799653795490&hsa_src=&hsa_tgt=&hsa_kw=&hsa_mt=&hsa_net=adwords&hsa_ver=3&gad_source=2&gad_campaignid=23638357601&gclid=CjwKCAjwpcTNBhA5EiwAdO1S9onFR3Ps-Uo_FeQxbwyqEVZIgtu64nQ2Vna9o4P5T22cdyaeT8kaIBoCEyoQAvD_BwE
+
+*** 
+
+
 ***
 ***
 ultima actualizacion 09 marzo 2026 (los 14 de abajo)
 ***
 ***
 
-#28
+# 28
 Cuando el malestar tiene sentido
 10, 11 y 12 marzo
 
 Inscripcion: https://marketing.gabrielflocco.com/Cuando-el-malestar-tiene-sentido?utm_medium=paid&utm_source=ig&utm_id=120238768337340727&utm_content=120238768337430727&utm_term=120238768337380727&utm_campaign=120238768337340727&fbclid=PAb21jcAQYXiVleHRuA2FlbQEwAGFkaWQBqyyF7vFAh3NydGMGYXBwX2lkDzU2NzA2NzM0MzM1MjQyNwABp8v1UKu94PQN2nmnl_cxdMLyqnxyHL5wn_4bkRisqRR1Xh_T_a0ISlak4hRX_aem_wCc4l1PS9FTcQwnNsHhdAA
 
 ***
-#27
+# 27
 Escribe publica y vende tu libro
 8,9, 10 y 11 marzo
 19:00 pm colombia
@@ -28,7 +126,7 @@ Inscripciones
 https://www.axis-marketing.com/training-page?utm_source=Facebook&utm_medium=CPC&utm_campaign=9MARZO_COLD_WEBINAR_DAILYRULEDDBUDGET&utm_content=9MARZO_INTERESTSTACK_NEWADS&fbc_id=120241889874870598&h_ad_id=120241889874820598&fbclid=%7B%7Bfbclid%7D%7D&utm_id=120241889874810598&utm_term=120241889874870598
 
 ***
-#26
+# 26
 Daxus Power bi
 
 16 al 19 marzo
@@ -36,7 +134,7 @@ Daxus Power bi
 Inscrpciones: https://www.daxus.com/acelerador-powerbi-fb?utm_source=%5BCONVERS%C3%83O%5D%20%5BLEADS%5D%20%5BLATPBI13%5D%20%5BABO%5D%20%5BPA%C3%8DSES%5D%20V%C3%A1rios%20pa%C3%ADses&utm_medium=12%20-%20%5BLATPBI13%5D%20%5BPA%C3%8DSES%5D%20Chile&utm_campaign=latpbi13&utm_content=v05latpbi13%20-%20Curso%20gratuito%20making%20of&utm_term=Facebook_Instream_Video&fbclid=IwdGRjcAQW1gtjbGNrBBbWBWV4dG4DYWVtATAAYWRpZAGrMzx3Eak3c3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEeykw6lIBasGdVtR8tGrRQ_tEcE0Z5p5Uezkov1QwDYQ04rDyjf9tQIbkU5MM_aem_C5X4Yq7C_8INbqSGxfzYfA&utm_id=120246139431350583
 
 ***
-#25
+# 25
 IA
 15 y 16 marzo  21 hrs argentina
 
@@ -46,7 +144,7 @@ Inscripciones
 https://aprendecon.axeljutoran.com/potenciatusventasregistropag?utm_source=ig&utm_medium=paid&utm_campaign=Captaci%C3%B3n%20%7C%20lanzamiento%20%7C%20Febrero%202026%20%7C%20TF%7C%20Sales&utm_content=Chile%20%7C%20Abierto%20%7C%20IG&utm_term=Ad%C2%B45_VD%20-%20Win%20Ad%20V2&utm_id=120240563341240297&adset_id=120240563341080297&ad_id=120241029753680297&utm_creative_format=Instagram_Feed&utm_marketing_tactic=prospecting&fbclid=PAb21jcAQV8jhleHRuA2FlbQEwAGFkaWQBqy6UWp-A-XNydGMGYXBwX2lkDzU2NzA2NzM0MzM1MjQyNwABp-F_Qi0gruLLVzHlj45bpuujP-MU-zILLxiWym-qsa5gNyDHFMW1KUvtX_w3_aem_Vt_fz1NP4B-bhGLg5ckEzA
 
 ***
-#24
+# 24
 Aprende a unificar datos fragmentados en una vista 360
 
 18 marzo
@@ -61,7 +159,7 @@ Webinar 100% gratuito de itil
 https://www.facebook.com/share/1DfXf6y8A7/
 
 ***
-#23
+# 23
 Evaluacion predictiva temprana
 
 10 marzo 12:30 chile
@@ -69,7 +167,7 @@ Evaluacion predictiva temprana
 https://www.facebook.com/share/1CU2835fNA/
 
 ***
-#22
+# 22
 Digital experience:
 Historias de instagram que venden
 5 marzo 6pm hora miami
@@ -77,14 +175,14 @@ Historias de instagram que venden
 https://armandotrafficker.com/l-digitalizate-webinars/?utm_source=ig&utm_medium=paid&utm_campaign=120242649137130081&utm_term=120242649137280081&utm_content=120242649137240081&utm_id=120242649137130081&fbclid=PAb21jcAQTB-NleHRuA2FlbQEwAGFkaWQBqzANbDuzYXNydGMGYXBwX2lkDzU2NzA2NzM0MzM1MjQyNwABpyQLfIy9YFJfXBXclgl4dtlK7K2dJNl0D450sqsLVNzeEYfh9sgmSE2BJaqK_aem_sdJW22ij3AkB2_wpYz2baA
 
 ***
-#21
+# 21
 Cambiar la forma de liderar
 5 de marzo, 18:30 gmt -3  buenos aires
 
 https://www.jclucas.com.ar/tres-claves-definitivas-registro?fbclid=IwdGRjcAQPP0tleHRuA2FlbQEwAGFkaWQBqy-EUSKZlXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABHqD59h8cbwDHDsSBjpztYeNuTe5bFPR6mdpWRDcTulDkqAy-zx-w4W8N61On_aem_TKV4AMZuOAvKyofrumb3Pg&utm_medium=paid&utm_source=fb&utm_id=120242060096100693&utm_content=120242060096080693&utm_term=120242060096090693&utm_campaign=120242060096100693
 
 ***
-#20
+# 20
 Atom: IA conversacional para ventas
 
 18 marzo 10:00 am
@@ -92,14 +190,14 @@ Atom: IA conversacional para ventas
 https://www.facebook.com/share/1CcqCGhpWY/
 
 ***
-#19
+# 19
 Descubre data 360
 18 de marzo
 
 https://www.facebook.com/share/18Q9hfpnWp/
 
 ***
-#18
+# 18
 Webinar La destrucción creativa de las oficinas contables tradicionales
 
 18 marzo
@@ -108,7 +206,7 @@ Webinar La destrucción creativa de las oficinas contables tradicionales
 Inscripción https://share.google/OmSby0fDVbSLjSrXv
 
 ***
-#18
+# 18
 Hashtag: semana del excel
 30 de marzo al 2 de abril
 21:00 (atentos al cambio de horario)
@@ -117,7 +215,7 @@ https://youtube.com/shorts/42yBfyqQLAI?si=ieDunuRB3xhpBgYU
 
 
 ***
-#17
+# 17
 AI engineer
 10 marzo 14:00 chile
 
@@ -125,7 +223,7 @@ Inscripcion: https://www.lidr.co/workshop-sistemas-rag-ia/?utm_source=youtube_ad
 
 
 ***
-#16
+# 16
 SDD, spect driven development
 17 marzo
 14:00 chile
@@ -133,7 +231,7 @@ SDD, spect driven development
 https://www.facebook.com/share/1J7hv7Q456/
 
 ***
-#15
+# 15
 Lewagon: construir un juego con javascript
 19 marzo
 20:00 chile
