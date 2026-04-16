@@ -2,12 +2,16 @@
 
 ***
 ***
-ultima actualizacion 16 Abril 2026 (2 de abajo)
+ultima actualizacion 16 Abril 2026 (los 3 últimos de abajo)
 ***
 ***
 
+# 12
 
+finanzas pro
+20 al 24 de Abril
 
+https://empieza.metapro.academy/finanzaspro-yt1?utm_source=Youtube&utm_medium=199958793488&utm_campaign=23463509452&utm_term=199958793488&utm_content=800634246425&gad_source=2&gad_campaignid=23463509452&gclid=Cj0KCQjwy_fOBhC6ARIsAHKFB78LutpbSOVxto6LozycToplknycQM6WdK_5gpH7_-yQ4ZUpT4_8b8EaAm37EALw_wcB
 
 
 ***
