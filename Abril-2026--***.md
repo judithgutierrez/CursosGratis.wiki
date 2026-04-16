@@ -1,5 +1,19 @@
 ***
 ***
+ultima actualizacion 16 Abril 2026 (1 de abajo)
+***
+***
+
+# 10
+
+la semana Excel Imparable
+21, 22, 23 y 26 de Abril
+
+inscripción
+https://hazloconexcel.com/bootcamp-imparable-en-excel/
+
+***
+***
 ultima actualizacion 30 marzo 2026 (los 9 de abajo)
 ***
 ***
