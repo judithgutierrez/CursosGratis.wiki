@@ -1,7 +1,18 @@
 ***
 ***
-ultima actualizacion 16 Abril 2026 (1 de abajo)
+ultima actualizacion 16 Abril 2026 (2 de abajo)
 ***
+***
+
+# 11
+
+Daxus: CURSO GRATUITO DE POWER BI
+CON INTELIGENCIA ARTIFICIAL 
+DEL 27 AL 30 DE ABRIL - SIEMPRE A LAS 7:30 PM
+
+Inscripción
+https://www.daxus.com/acelerador-powerbi-rp?utm_campaign=latpbi14&utm_source=23759309647&utm_medium=195089550709&utm_content=805285509960&utm_term=g&gad_source=1&gad_campaignid=23759309647&gbraid=0AAAAA9SYILTXijpsOs3gDlD2n7PT8ezLe&gclid=Cj0KCQjwkYLPBhC3ARIsAIyHi3TzuRCXEL-DK9WsiVDqZzx6G5OQLVxnhf3XJ85Tr-2g2ob1H_F64JYaAj8PEALw_wcB
+
 ***
 
 # 10
@@ -9,7 +20,7 @@ ultima actualizacion 16 Abril 2026 (1 de abajo)
 la semana Excel Imparable
 21, 22, 23 y 26 de Abril
 
-inscripción
+Inscripción
 https://hazloconexcel.com/bootcamp-imparable-en-excel/
 
 ***
