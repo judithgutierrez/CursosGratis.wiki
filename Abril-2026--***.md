@@ -9,6 +9,7 @@ ultima actualizacion 16 Abril 2026 (los 4 últimos de abajo)
 # 13
 
 IA 3 en 4
+
 20, 21, 22, 23 DE ABRIL
 
 Inscripción
