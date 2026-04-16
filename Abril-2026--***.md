@@ -20,6 +20,7 @@ https://training.centeia.com/vop-f1-av4-lanzamiento-centeia/?utm_source=google&u
 # 12
 
 finanzas pro
+
 20 al 24 de Abril
 
 Inscripción
@@ -32,6 +33,7 @@ https://empieza.metapro.academy/finanzaspro-yt1?utm_source=Youtube&utm_medium=19
 
 Daxus: CURSO GRATUITO DE POWER BI
 CON INTELIGENCIA ARTIFICIAL 
+
 DEL 27 AL 30 DE ABRIL - SIEMPRE A LAS 7:30 PM
 
 Inscripción
@@ -42,6 +44,7 @@ https://www.daxus.com/acelerador-powerbi-rp?utm_campaign=latpbi14&utm_source=237
 # 10
 
 la semana Excel Imparable
+
 21, 22, 23 y 26 de Abril
 
 Inscripción
