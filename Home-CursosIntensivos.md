@@ -11,4 +11,4 @@ Te deseamos éxito y suerte en tu carrera profesional y que tengas un excelente 
 Equipo creativo de "Empleos y Cursos QA".
 
 
-**# Ahora puedes agregar acá tus cursos que propongas en los comentarios:** https://github.com/judithgutierrez/CursosGratis/discussions
+**# Ahora puedes agregar acá tus cursos que propongas en los comentarios:** https://github.com/judithgutierrez/CursosGratis/discussions/1
