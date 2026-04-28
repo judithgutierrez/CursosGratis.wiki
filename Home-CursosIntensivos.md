@@ -9,3 +9,6 @@ Algunos te proporcionarán Certificado con un modico precio y otros Certificado 
 Te deseamos éxito y suerte en tu carrera profesional y que tengas un excelente día.
 
 Equipo creativo de "Empleos y Cursos QA".
+
+
+**# Ahora puedes agregar acá tus cursos que propongas en los comentarios:** https://github.com/judithgutierrez/CursosGratis/discussions
