@@ -1,5 +1,34 @@
 ***
 ***
+Última modificación 12 de Junio
+***
+***
+
+#4
+
+bigschool
+Apúntate Gratis a 3 Clases en Directo,
+AAprende a Programar con Agentes de IA y Consigue Tu Certificado
+
+23, 24, 25 de Junio a las 19:00 (España)
+
+INSCRIPCIÓN:
+https://thebigschool.com/sp/curso-desarrollo-ia-agentes-a-gads/?utm_source=adwords&utm_medium=cpc&utm_campaign=mdev3-lz-curso-desarrollo-ia&utm_term=&utm_campaign=&utm_source=adwords&utm_medium=ppc&hsa_acc=1662298991&hsa_cam=23924363929&hsa_grp=196969152363&hsa_ad=812218580528&hsa_src=&hsa_tgt=&hsa_kw=&hsa_mt=&hsa_net=adwords&hsa_ver=3&gad_source=2&gad_campaignid=23924363929&gclid=CjwKCAjwuanRBhBSEiwAY5y6V39_3w50YZup_QOo9Og40vce5p1keTGDxeEjPZSH9zmExNx6yH1mVRoCyrYQAvD_BwE#
+
+***
+
+#3
+
+IA 3 en 4
+
+29, 30 de junio y 1, 2 de julio
+13:00 H chile
+
+INSCRIPCIÓN:
+https://training.centeia.com/vop-f1-u-lanzamiento-centeia/?utm_source=google&utm_medium=cpc&utm_campaign=c23912739756&utm_content=a812162200697&utm_term=AMERICA&gad_source=2&gad_campaignid=23912739756&gclid=CjwKCAjwuanRBhBSEiwAY5y6V7uxvxDw1aMDDCgyHDxhg0Fal8_oejiQPOy1jFXjqJToBEpPxVu41BoCMAMQAvD_BwE#form
+
+***
+***
 Última modificación 1 de Junio
 ***
 ***
