@@ -1,5 +1,37 @@
 ***
 ***
+Última modificación 2 de Agosto 2026
+***
+***
+
+#4
+
+latam couching networks: pnl + neurociencias
+3 y 4 de Agosto
+
+Inscripción:
+https://www.instagram.com/p/DbMJccAAtoF/?igsh=MTNnYWpqdnozbWdiZQ%3D%3D
+
+***
+
+#3
+curso de Claude Code
+
+Inscripción:
+https://claudecode.imperioagentico.com/?utm_medium=paid&utm_source=ig&utm_id=120253236321790368&utm_content=120253281446000368&utm_term=120253236321800368&utm_campaign=120253236321790368&fbclid=PAb21jcATbzrtwZG9mAmV4dG4DYWVtATAAYWRpZAGrObj13YGgc3J0YwZhcHBfaWQPNTY3MDY3MzQzMzUyNDI3AAGnoxMaKMW6ldd-ebyhH88s0uNOHjBO_dO949x12tC36fh4FUsw1jppdkt2pmQ_aem_ld0k1d9wPb85fSkUrsWUQw
+
+***
+
+#2
+Claude para Profesionales
+Jueves 6 de agosto
+
+Inscripción:
+https://www.ovosoftware.cl/claude?utm_medium=paid&utm_source=ig&utm_id=52640381607690&utm_content=52738204695290&utm_term=52738204695090&utm_campaign=52640381607690&fbclid=PAb21jcATb0F9wZG9mAmV4dG4DYWVtATAAYWRpZAAAL_cSCH_ac3J0YwZhcHBfaWQPNTY3MDY3MzQzMzUyNDI3AAGncRaC8gpnrr88_VhnMQkso6eZBn_KD8ULxjAjSgjc_mHRCktbO-I8gq1PfwM_aem_zu0d-fc6dYsDBdYKXB1_cg
+
+
+***
+***
 Última modificación 12 de Julio 2026
 ***
 ***
