@@ -15,6 +15,7 @@ https://www.instagram.com/p/DbMJccAAtoF/?igsh=MTNnYWpqdnozbWdiZQ%3D%3D
 ***
 
 #3
+
 curso de Claude Code
 
 Inscripción:
@@ -23,6 +24,7 @@ https://claudecode.imperioagentico.com/?utm_medium=paid&utm_source=ig&utm_id=120
 ***
 
 #2
+
 Claude para Profesionales
 Jueves 6 de agosto
 
