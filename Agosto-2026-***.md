@@ -1,5 +1,19 @@
 ***
 ***
+Última modificación 5 de Agosto 2026
+***
+***
+
+#4
+
+Daxus: IA
+10 al 13 de Agosto
+
+Inscripción:
+https://www.daxus.com/inmersion-ia-yt?utm_campaign=latia06&utm_source=24076757194&utm_medium=193990715250&utm_content=818500870761&utm_term=&gad_source=2&gad_campaignid=24076757194&gclid=Cj0KCQjw-MDTBhCgARIsAKAkdlSvhEAsCoGBPUhkhZAYHDk5q7KvZkfkblXRM5IsX486Dp12jtXrir0aAtDXEALw_wcB
+
+***
+***
 Última modificación 2 de Agosto 2026
 ***
 ***
