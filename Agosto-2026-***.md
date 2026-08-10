@@ -1,3 +1,23 @@
+
+
+
+***
+***
+Última modificación 10 de Agosto 2026
+***
+***
+
+#6
+
+La pieza que está frenando
+tu vida no es la falta de capacidad;
+ES EL AUTOSABOTAJE
+10 AL 13 DE AGOSTO | 6:00 P.M. CDMX
+
+Inscripción:
+https://inquebrantables.danielhabif.com/evento/?utm_source=GoogleAds&utm_medium=&utm_campaign=Google_Caliente_LATAM_LPA&utm_content=Caliente_LATAM&utm_term=AD_33&vk_source=paid_googleads&vk_ad_id=818557813192&gad_source=2&gad_campaignid=24072653441&gclid=CjwKCAjwyuDTBhB-EiwANCQhLCanpQGiOA1hZRncbk35y3V2qEM8PWO9OYCj-Wz03vqi2VxK82wsEBoC3gsQAvD_BwE
+
+
 ***
 ***
 Última modificación 5 de Agosto 2026
