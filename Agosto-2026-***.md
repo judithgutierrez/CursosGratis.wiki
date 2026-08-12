@@ -7,9 +7,6 @@
 #11
 
 Correlaciona métricas, trazas y logs en segundos, y resuelve los problemas más rápido. Regístrate en el webinar que incluirá una demostración de Datadog.
- 
-2 días
-Correlaciona métricas, trazas y logs en segundos, y resuelve los problemas más rápido. Regístrate en el webinar que incluirá una demostración de Datadog.
 
 27 Agosto
 
