@@ -1,6 +1,13 @@
 
 
 
+
+Masterclass gratuita liderazgo en tiempos de IA (Diplomado en Marketing Digital de la Universidad del Desarrollo)
+24 Agosto
+
+Inscripción:
+https://www.instagram.com/p/Db3U-KxM9Qm/?igsh=MTZoOTRxc214d29nNw%3D%3D
+
 ***
 ***
 Última modificación 10 de Agosto 2026
