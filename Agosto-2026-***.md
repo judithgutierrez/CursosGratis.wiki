@@ -1,7 +1,7 @@
 
 
 
-
+#7
 Masterclass gratuita liderazgo en tiempos de IA (Diplomado en Marketing Digital de la Universidad del Desarrollo)
 
 24 Agosto
@@ -36,6 +36,7 @@ https://inquebrantables.danielhabif.com/evento/?utm_source=GoogleAds&utm_medium=
 #5
 
 Daxus: IA
+
 10 al 13 de Agosto
 
 Inscripción:
@@ -50,6 +51,7 @@ https://www.daxus.com/inmersion-ia-yt?utm_campaign=latia06&utm_source=2407675719
 #4
 
 latam couching networks: pnl + neurociencias
+
 3 y 4 de Agosto
 
 Inscripción:
@@ -69,6 +71,7 @@ https://claudecode.imperioagentico.com/?utm_medium=paid&utm_source=ig&utm_id=120
 #2
 
 Claude para Profesionales
+
 Jueves 6 de agosto
 
 Inscripción:
@@ -84,6 +87,7 @@ https://www.ovosoftware.cl/claude?utm_medium=paid&utm_source=ig&utm_id=526403816
 #1
 
 Hashtag: Semana de la Inteligencia Artificial
+
 Del 3 al 6 de agosto
 21h ARG
 
