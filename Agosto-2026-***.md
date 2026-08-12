@@ -6,7 +6,7 @@ Masterclass gratuita liderazgo en tiempos de IA (Diplomado en Marketing Digital 
 
 24 Agosto
 
-Inscripción:
+Inscripción (botón registrarse solo por celular):
 https://www.instagram.com/p/Db3U-KxM9Qm/?igsh=MTZoOTRxc214d29nNw%3D%3D
 
 ***
