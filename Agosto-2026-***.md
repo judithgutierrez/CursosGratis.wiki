@@ -37,9 +37,22 @@ masterclass de inversión con un experimentado portfolio manager
 Inscripción (botón registrarse solo por celular):
 https://www.instagram.com/p/Dbs54MOg03C/?igsh=OGkwcW9jbnhzcmRp
 
+
 ***
 
 #8
+
+webinar tips y buenas prácticas para simplificar tareas, encontrar información más rápido y crear documentos profesionales con Adobe Acrobat
+
+18 agosto
+
+Inscripción:
+https://www.instagram.com/p/DbuNn5AMXwH/?igsh=ZjllOXppa2tubzI2
+
+
+***
+
+#7
 
 Latam coaching networks: Neurociencias y Liderazgo sostenible
 
@@ -48,16 +61,6 @@ Latam coaching networks: Neurociencias y Liderazgo sostenible
 Inscripción (botón registrarse solo por celular):
 https://www.instagram.com/p/Db4Z74eAFVT/?igsh=MTh0dHRudnc0MzkweA%3D%3D
 
-***
-
-#7
-
-webinar tips y buenas prácticas para simplificar tareas, encontrar información más rápido y crear documentos profesionales con Adobe Acrobat
-
-18 agosto
-
-Inscripción:
-https://www.instagram.com/p/DbuNn5AMXwH/?igsh=ZjllOXppa2tubzI2
 
 ***
 ***
