@@ -3,6 +3,7 @@
 
 
 Masterclass gratuita liderazgo en tiempos de IA (Diplomado en Marketing Digital de la Universidad del Desarrollo)
+
 24 Agosto
 
 Inscripción:
@@ -19,6 +20,7 @@ https://www.instagram.com/p/Db3U-KxM9Qm/?igsh=MTZoOTRxc214d29nNw%3D%3D
 La pieza que está frenando
 tu vida no es la falta de capacidad;
 ES EL AUTOSABOTAJE
+
 10 AL 13 DE AGOSTO | 6:00 P.M. CDMX
 
 Inscripción:
