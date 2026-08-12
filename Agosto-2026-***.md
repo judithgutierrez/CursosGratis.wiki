@@ -1,13 +1,24 @@
 
 
 
-#7
+#8
 Masterclass gratuita liderazgo en tiempos de IA (Diplomado en Marketing Digital de la Universidad del Desarrollo)
 
 24 Agosto
 
 Inscripción:
 https://www.instagram.com/p/Db3U-KxM9Qm/?igsh=MTZoOTRxc214d29nNw%3D%3D
+
+***
+
+#7
+
+webinar tips y buenas prácticas para simplificar tareas, encontrar información más rápido y crear documentos profesionales con Adobe Acrobat
+
+18 agosto
+
+Inscripción:
+https://www.instagram.com/p/DbuNn5AMXwH/?igsh=ZjllOXppa2tubzI2
 
 ***
 ***
