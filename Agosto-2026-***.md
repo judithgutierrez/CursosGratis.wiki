@@ -1,13 +1,52 @@
+***
+***
+Última modificación 12 de Agosto 2026
+***
+***
 
+#11
 
+Correlaciona métricas, trazas y logs en segundos, y resuelve los problemas más rápido. Regístrate en el webinar que incluirá una demostración de Datadog.
+ 
+2 días
+Correlaciona métricas, trazas y logs en segundos, y resuelve los problemas más rápido. Regístrate en el webinar que incluirá una demostración de Datadog.
 
-#8
+27 Agosto
+
+Inscripción (botón registrarse solo por celular):
+https://www.instagram.com/p/Db3wMoHsWTc/?igsh=MXFzeHhncTdiN2JoNA==
+
+***
+
+#10
 Masterclass gratuita liderazgo en tiempos de IA (Diplomado en Marketing Digital de la Universidad del Desarrollo)
 
 24 Agosto
 
 Inscripción (botón registrarse solo por celular):
 https://www.instagram.com/p/Db3U-KxM9Qm/?igsh=MTZoOTRxc214d29nNw%3D%3D
+
+***
+
+#9
+
+masterclass de inversión con un experimentado portfolio manager
+
+18 de agosto
+
+Inscripción (botón registrarse solo por celular):
+https://www.instagram.com/p/Dbs54MOg03C/?igsh=OGkwcW9jbnhzcmRp
+
+***
+
+#8
+
+Latam coaching networks: Neurociencias y Liderazgo sostenible
+
+13 de Agosto
+
+Inscripción (botón registrarse solo por celular):
+https://www.instagram.com/p/Db4Z74eAFVT/?igsh=MTh0dHRudnc0MzkweA%3D%3D
 
 ***
 
