@@ -1,5 +1,80 @@
 ***
 ***
+Última modificación 14 de Agosto 2026
+***
+***
+
+
+# 17 
+
+Curso Porque migrar wmware a aws
+
+19 Agosto
+
+https://webinars.templet.io/escala/por-que-migrar-vmware-a-aws?fbclid=PAb21jcATqBgtwZG9mAmV4dG4DYWVtATAAYWRpZAGrN_2T1H1kc3J0YwZhcHBfaWQPNTY3MDY3MzQzMzUyNDI3AAGn43acx9lfB0u2nRr2SAAPvRazRo7lEETaKoANxGW6eld0Ijj0FGE-keKulZw_aem_1hZzULFpB6O_hDrWF5s7YQ&utm_campaign=webinar&utm_content=estatico&utm_id=120251166330250164&utm_medium=meta&utm_source=cpc&utm_term=vmware_aws_caso_real_tibio_latam
+
+***
+
+# 16
+
+ Curso de claude
+
+Este sábado. Elige tu horario.
+9:00 AM CDMX
+10:00 AM Colombia, Perú y Ecuador
+12:00 PM Argentina y Chile
+11:00 AM USA ET / 8:00 AM USA PT
+
+https://www.instagram.com/p/Db6Cw2qAPYV/?igsh=YnB3a2oxbTVzcXpx
+
+***
+
+# 15
+
+Webinar gratuito que tu infraestructura soporte ia
+
+20 de agosto, 2026
+
+https://www.instagram.com/p/DbuBblqs84U/?igsh=emViMmN0YTltYzBu
+
+***
+
+# 14
+
+Curso analisis estadistico
+
+Sábado, 29 agosto de 2026.
+Hora: 10:00 a.m. (hora de Chile).
+
+https://www.instagram.com/p/Db5HBANskx0/?igsh=eXN3YWljdGtxa3B0
+
+***
+
+# 13
+
+Curso data breach
+
+18 de agosto | 18:00 h (México)
+
+https://www.instagram.com/p/Db6BlnQMAgZ/?igsh=bm82NzcweWZxeHFi
+
+***
+
+# 12
+
+Curso arquitectura multiagente
+
+Martes, 18 de agosto · 🇲🇽 10h · 🇨🇴 11h · 🇦🇷 13h · 🇪🇸 18h
+
+https://www.instagram.com/p/DbspL0kAykA/?igsh=MTQ5ZmRqemtkOWt2MQ==
+
+***
+
+
+
+
+***
+***
 Última modificación 12 de Agosto 2026
 ***
 ***
