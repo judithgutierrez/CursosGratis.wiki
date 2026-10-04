@@ -1,3 +1,13 @@
+***
+
+# 8
+
+HASHTAG: Semana de la Inteligencia Artificial
+
+26 al 29 de octubre
+
+https://lp.hashtagcapacitaciones.com/ia/semana/inscripcion?fonte=yt-chile&conversion=lcto-liacap-chile&utm_source=google-ads&origemurl=198917757774&origemads=824922818874&utm_campaign=24255660890&utm_medium=198917757774&utm_content=824922818874&utm_term=&gad_source=2&gad_campaignid=24255660890&gclid=Cj0KCQjwz4LWBhCMARIsAFEG5MoXP2lENsrDwMh6o4WTH-I7YJQze64ASWSOpl6KYwt0lpODkpiF19YaAs-HEALw_wcB&curso=ia
+
 
 ***
 
