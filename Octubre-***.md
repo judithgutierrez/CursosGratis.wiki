@@ -1,3 +1,24 @@
+
+***
+
+# 7
+
+Prompt en maching learning
+
+8 de Octubre 16:00
+
+https://www.instagram.com/p/DdnB1E-Mxqo/?stkn=cjMza3Z2eXl5OTV0
+
+***
+
+# 6
+
+AWS IA Practitioner
+
+14 y 15 Octubre
+
+https://www.instagram.com/p/Ddt9w_VMoGI/?stkn=MWY2MTNzc3BhMXFrdA==
+
 ***
 ***
 Última modificación 1 de Octubre 2026
