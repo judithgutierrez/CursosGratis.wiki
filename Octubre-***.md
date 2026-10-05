@@ -1,3 +1,52 @@
+
+
+
+***
+***
+Última modificación 5 de Octubre 2026
+***
+***
+
+# 12
+
+IA para los negocios
+
+20 Octubre
+
+
+https://www.instagram.com/p/DdUXAxTs1U1/?stkn=NGw1Z25wZHJiZmph
+
+***
+
+# 11
+
+El nuevo liderazgo ejecutivo
+
+6 Octubre
+
+
+https://brujulaejecutiva.com/captura/?utm_source=Instagram_Reels&utm_medium=cpc&utm_campaign=WBN_CONVERSAO_LEADS_PF_01&utm_content=C08_IMAGEM_WBN_LEADS%7C120251803207130024&utm_term=H_M_30_55_CHILE&fbclid=PAb21jcAUvDJ5leHRuA2FlbQEwAHBkb2YCYWRpZAGrOGDxMkcIc3J0YwZhcHBfaWQPNTY3MDY3MzQzMzUyNDI3AAGnSZB8DL2pD5DTIWlZg4-_frTjuhc391nT8QaqycJmv7RT9zTw0hs53KvamMo_aem_fkajj_X1XtJh4vaBkNiIug&utm_id=120251723549690024
+
+***
+
+# 10
+
+Negociación salarial
+
+
+https://recursos.smartplacement.net/negociacion-salarial-1?utm_source=Meta&utm_medium=Paid&utm_campaign=Webinar-AON&utm_content=Negociacion-Salarial&utm_id=23858825122830425&hsa_acc=253567683328631&hsa_cam=23858825122830425&hsa_grp=23858825122870425&hsa_ad=120203221353610426&hsa_src=ig&hsa_net=facebook&hsa_ver=3&fbclid=PAb21jcAUuwfpleHRuA2FlbQEwAHBkb2YCYWRpZAGrNHOlu8dqc3J0YwZhcHBfaWQPNTY3MDY3MzQzMzUyNDI3AAGnuFTqGUDlvr1tdPeth6y6VktjusLWqwO_q-xjjemC2QBIl5D_31436aYsOO8_aem_HPvettC1hjwnE4j-kXhprA&utm_term=23858825122870425
+
+***
+
+# 9
+
+Claude code
+
+13 Octubre
+
+
+https://www.instagram.com/p/Dd_whfPgw6V/?stkn=dnlwMGs2cndqOTNy
+
 ***
 
 # 8
@@ -34,7 +83,7 @@ https://www.instagram.com/p/Ddt9w_VMoGI/?stkn=MWY2MTNzc3BhMXFrdA==
 Última modificación 1 de Octubre 2026
 ***
 ***
-***
+
 
 # 5
 
