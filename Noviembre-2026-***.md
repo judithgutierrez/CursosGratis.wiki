@@ -5,6 +5,36 @@ Ultima modificación 30 de Octubre 2026
 ***
 ***
 
+# 8
+
+Tecnologías disruptivas
+
+30 y 31 de octubre
+
+https://congreso.transdigital.mx/?fbclid=PAb21jcAVR13lleHRuA2FlbQEwAHBkb2YCYWRpZAGrN07yUBEac3J0YwZhcHBfaWQPNTY3MDY3MzQzMzUyNDI3AAGnJ6cB-DZH3mjJA-vCWLjJFLGU4QaGqX3oUTY-4bsyo8pyJfTxMuWC-fCJUyA_aem_rhP2mDwhz1-UvARJw1oNdQ&utm_medium=paid&utm_source=ig&utm_id=120250627265130410&utm_content=120250627265890410&utm_term=120250627265300410&utm_campaign=120250627265130410
+
+***
+
+# 7
+
+El valor del controller
+
+4 noviembre
+
+https://www.instagram.com/p/DfFXLjcsoFP/?vrfl=MWpjNnY1dnppOXY1OA==
+
+***
+
+# 6
+
+Curso IA Heroes
+
+9 al 12 de Noviembre
+
+https://programas.learningheroes.com/ia-heroes/ia-heroes-live?bp=06&utm_campaign=iah19_meta_espa%C3%B1a_inhouse_abo&utm_source=facebook&utm_medium=paid&utm_id=120253220669940153&hsa_acc=1661757867611663&hsa_cam=120253309065800153&hsa_grp=120253309066020153&hsa_ad=120253309066010153&hsa_src=fb&hsa_net=facebook&hsa_ver=3&fbclid=IwdGRjcAVRrExleHRuA2FlbQEwAHBkb2YFYWRpZAGrOb-sKf55c3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEfzDtMLRPxJsFVdv57WBwwuNCBqK_W1Z7J1gC7HgpUrYTymkC0GbbvcFhiGp4_aem_jbOuJvL7H9co9PrzmMDz8w&utm_content=120253309066010153&utm_term=120253309066020153
+
+***
+
 # 5
 
 Daxus: curso de IA
