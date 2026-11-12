@@ -1,5 +1,41 @@
 
 
+
+***
+
+# 16
+
+Taller
+Subsidio sectores medios DS.01
+Ahorro y planificación financiera
+Credito hipotecario
+
+10, 17 y 24 de noviembre
+
+https://www.facebook.com/share/1FbyHM1Udj/
+
+***
+
+# 15
+
+(se parece a la publicación 9, pero es otro curso)
+
+curso de Bolsa de santiago
+
+17 de Noviembre
+
+https://www.facebook.com/share/18ru8bxvMm/
+
+***
+
+# 14
+
+Kiro y amazon quick
+
+25 y 26 de noviembre
+
+https://www.facebook.com/share/1Jr2eZGFaV/
+
 ***
 
 # 13
