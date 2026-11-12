@@ -1,4 +1,16 @@
 
+
+***
+
+# 13
+
+Ver en Canal de youtube de 'subela'
+Episodio 1 de Reinicia: ¿en qué momento perdimos el control de internet?
+
+16 de Noviembre
+
+https://www.instagram.com/reel/DfgBHZuiyFG/?psln=dDc4amljYm5pMWt4
+
 ***
 
 # 12
