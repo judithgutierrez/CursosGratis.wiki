@@ -4,17 +4,33 @@ Ultima modificación 12 de Noviembre 2026
 ***
 ***
 
+# 27
 
+Masterclass de IA
 
+15 de Noviembre
 
+https://vs.visualbusiness.com/master-ia/directo?utm_medium=cpc&utm_source=ig_Instagram_Reels&utm_content=06%20%C2%B7%20A_P1_Persona-Alberto_SinProgramar_v1&utm_campaign=VBS_masterIA1126_CAPT_LATAM_CBO&utm_term=01_P1-Persona_LATAM_30-55_Broad_IMG&fbclid=PAb21jcAVU5glleHRuA2FlbQEwAHBkb2YCYWRpZAGrOobgPIFQc3J0YwZhcHBfaWQPNTY3MDY3MzQzMzUyNDI3AAGnrYZKFCmmhqHjHCjG4PhlQuITkDXc4VdhLaFcsaIGo6ZedPlkffr4nkJzF4w_aem_rYxa_UTdf_0hFmt_4dtxVg&utm_id=120254144332940432
 
+***
 
+# 26
 
+IA empresarial con AWS
 
+19 de Noviembre
 
+https://webinars.templet.io/escala/kiro-quick?fbclid=IwdGRjcAVU6YtleHRuA2FlbQEwAHBkb2YFYWRpZAGrOU8ZY_IUc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEfgaIAMyZhGp4b-0bnErSKAo9UnFB3VbeSqFCrF1EKmyW43Kw_cLnchIaUb0Y_aem_EvDEzQmUhh4CQHFaNwY-2w&utm_campaign=webinar&utm_content=estatico&utm_id=120252818414270164&utm_medium=meta&utm_source=cpc&utm_term=invite
 
+***
 
+# 25
 
+Curso de linkedin
+
+(sin fecha)
+
+https://www.instagram.com/p/DaMpviesfdG/?dlrf=eDloa3JlZGU3NWFx
 
 ***
 
