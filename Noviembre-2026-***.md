@@ -1,5 +1,46 @@
 
 ***
+
+# 12
+
+Reprograma tu mente
+
+19 de Noviembre
+
+https://www.facebook.com/share/19wvUxgspj/
+
+***
+
+# 11
+
+¿Puede la IA llegar a ser autoconciente?
+
+19 de noviembre
+
+https://www.facebook.com/share/1FjuhU7jXM/
+
+***
+
+# 10
+
+Neurocienciaas y liderazgo
+
+20 Noviembre
+
+https://www.facebook.com/share/1JBVZncXjP/
+
+***
+
+# 9
+
+Tres pasos para invertir en bolsa
+
+25 de Noviembre
+
+https://www.facebook.com/share/1FWcdByU2s/
+
+
+***
 ***
 Ultima modificación 30 de Octubre 2026    
 ***
