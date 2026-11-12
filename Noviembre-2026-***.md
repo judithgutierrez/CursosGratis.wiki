@@ -4,6 +4,50 @@ Ultima modificación 12 de Noviembre 2026
 ***
 ***
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+***
+
+# 23
+
+Automarizar la operariva de producto
+
+12 de Noviembre
+
+https://clase.productdirection.co/?utm_source=meta&utm_medium=paid&utm_campaign=2026-11_registro-frio&utm_content=d3-img&utm_term=d3-operativo&campaign_id=120252389187610654&adset_id=120252390323040654&ad_id=120252397826060654&site=ig&fbclid=PAb21jcAVV24ZleHRuA2FlbQEwAHBkb2YCYWRpZAGrOOsv_rCuc3J0YwZhcHBfaWQPNTY3MDY3MzQzMzUyNDI3AAGnqr2B9Z1Y09CjvyMUmF55lssW0BUwXkXXYUgThoscp1D2WQ55KvfXZ3kn28Q_aem_cAeL2xlb05_yunjW-wWskw&utm_id=120252389187610654
+
+***
+
+# 22
+
+Latam coaching networks
+
+11  y 12  de Noviembre
+
+https://www.instagram.com/p/DfTAB7MAbOt/?obrf=MWlmMTRpaHJyZjdzeA==
+
+***
+
+# 21
+
+Atalanta academi: Hacking Etico
+
+(sin fecha)
+
+https://atalantaacademy.com/curso-introduccion-ciberseguridad-gratis/?utm_source=meta&utm_medium=paid&utm_campaign=LAT_Leads_CursoGratis_Evergreen&utm_content=ES_A1H-Chico-Autoridad_v1&fbclid=PAb21jcAVX63RleHRuA2FlbQEwAHBkb2YCYWRpZAGrOGZc19xHc3J0YwZhcHBfaWQPNTY3MDY3MzQzMzUyNDI3AAGnTsXO4apHZgVmyw3lnyn9N-kMeCNAEmJXUSJwgZ1uGUzljObqyTeeGkswdJk_aem_lP_cq3xukUt3hfltshVxkw&utm_id=120251815058090263&utm_term=120251815058160263
+
 ***
 
 # 20
