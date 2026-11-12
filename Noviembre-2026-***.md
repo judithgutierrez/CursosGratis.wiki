@@ -1,5 +1,48 @@
+***
+***
+Ultima modificación 12 de Noviembre 2026    
+***
+***
 
+***
 
+# 20
+
+Gen IA en AWS
+
+25 y 26 de Noviembre
+
+https://webinars.templet.io/escala/fasttrack-gen-ai?fbclid=PAb21jcAVX7AJleHRuA2FlbQEwAHBkb2YCYWRpZAGrOWnSXcVkc3J0YwZhcHBfaWQPNTY3MDY3MzQzMzUyNDI3AAGnTsXO4apHZgVmyw3lnyn9N-kMeCNAEmJXUSJwgZ1uGUzljObqyTeeGkswdJk_aem_GD0SqdiNgmnvUTwSoeisjw&utm_campaign=webinar&utm_content=estatico&utm_id=120252933499260164&utm_medium=meta&utm_source=cpc&utm_term=invite_frio
+
+***
+
+# 19
+
+Cloud versando
+
+16 de Noviembre
+
+https://www.instagram.com/p/DfS9yP2gdaK/?obrf=MmY0dDZ0amx1OG01
+
+***
+
+# 18
+
+Incorporar SNP's a un flujo de trabajo sencillo
+
+20 de Noviembre
+
+https://www.facebook.com/share/19zBLps83M/
+
+***
+
+# 17
+
+Claude code
+
+(sin fecha)
+
+https://claudecode.imperioagentico.com/?fbclid=IwdGRjcAVcmIhleHRuA2FlbQEwAHBkb2YFYWRpZAGrObdwqeLgc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEfQkYVnPhEGjQEiCuPZgyW8zZfWTbIC6hBRyZGX_rxrU2uYMlPZPLKCDZ96-0_aem_9n3XhLit74lLmmoDkO2dHQ&utm_medium=paid&utm_source=fb&utm_id=120253236321790368&utm_content=120253275078060368&utm_term=120253236321800368&utm_campaign=120253236321790368
 
 ***
 
