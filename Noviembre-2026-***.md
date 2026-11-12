@@ -16,7 +16,15 @@ Ultima modificación 12 de Noviembre 2026
 
 
 
+***
 
+# 24
+
+Tech Talk Online
+
+25 de Noviembre
+
+https://www.instagram.com/p/DfPvHQqM9Kj/?rpxt=MWVuZHJ1Y2x6ZDNpNA==
 
 ***
 
