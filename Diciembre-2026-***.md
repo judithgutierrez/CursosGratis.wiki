@@ -1,8 +1,5 @@
 
 
-***
-
-# 18
 
 
 
@@ -11,7 +8,11 @@
 
 # 17
 
+Nutrición Integrativa
 
+7 de Diciembre al 31 de Enero
+
+https://www.facebook.com/share/1FFihYRweT/
 
 ***
 
